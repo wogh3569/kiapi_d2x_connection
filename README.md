@@ -14,6 +14,8 @@ Ubuntu 22.04
 ROS2 Humble  
 KIAPI D2X Device
 
+<img src="figures/kiapi_d2x_device.png" width="35%" height="35%" title="kiapi_d2x_device" alt="kiapi_d2x_device"></img>
+
 ## A. 파일 다운로드
 ```shell
 git clone https://github.com/wogh3569/kiapi_d2x_connection.git
